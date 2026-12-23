@@ -27,7 +27,7 @@
 .left { left:-70px; bottom:-40px; }
 .right { right:-75px; top:0; transform:scaleX(-1); }
 .mobileTail { display:none; }
-.wash { fill:#d8dfc9; opacity:.3; }
+.wash { fill:#e8cdb4; opacity:.3; }
 .orbit { stroke:#a63a2e; stroke-width:1; }
 .dot { fill:#a63a2e; }
 .branch { stroke:#a63a2e; stroke-width:1; stroke-linecap:round; stroke-linejoin:round; }

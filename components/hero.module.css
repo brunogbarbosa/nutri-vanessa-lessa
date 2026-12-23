@@ -17,10 +17,10 @@
 .ctaIcon svg { width: 20px; height: 20px; transition: transform .3s; }
 .cta:hover svg { transform: translate(2px,-2px); }
 .availability { display: flex; align-items: center; gap: 9px; margin-top: 16px; padding-left: 5px; color: #f3e5d3; font-size: 10px; letter-spacing: .08em; }
-.availability > span { width: 5px; height: 5px; border-radius: 50%; background: #93a87e; box-shadow: 0 0 0 4px #93a87e12; }
+.availability > span { width: 5px; height: 5px; border-radius: 50%; background: #c97f63; box-shadow: 0 0 0 4px #c97f6312; }
 .bottom { position: absolute; z-index: 3; left: 7.5%; right: 7.5%; bottom: 30px; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-top: 24px; border-top: 1px solid #f0d9c430; }
 .discover { display: flex; align-items: center; gap: 15px; min-height: 44px; font-size: 8px; letter-spacing: .16em; color: #f3e5d3; }
-.scrollLine { width: 1px; height: 32px; background: linear-gradient(#93a87e,transparent); }
+.scrollLine { width: 1px; height: 32px; background: linear-gradient(#c97f63,transparent); }
 .bottom > p { font-family: var(--font-heading); font-size: 21px; letter-spacing: .01em; }
 .bottom > p > span { display: block; text-align: center; margin-top: 5px; font-family: var(--font-body); font-size: 8px; text-transform: uppercase; letter-spacing: .22em; color: #e6c9ae; }
 .edition { color: #e6c9ae; font-size: 8px; letter-spacing: .16em; }
