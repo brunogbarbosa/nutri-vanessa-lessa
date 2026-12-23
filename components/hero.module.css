@@ -1,6 +1,6 @@
 .hero { position: relative; isolation: isolate; min-height: 780px; height: 100svh; max-height: 1200px; overflow: hidden; background: #211614; color: #fff8ef; }
 .photograph { position: absolute; z-index: -3; inset: 0 0 0 22%; mask-image: linear-gradient(90deg,transparent,#000 16%); }
-.photograph img { object-fit: cover; object-position: 62% 30%;  filter: brightness(1.05) saturate(1.07); }
+.photograph img { object-fit: cover; object-position: 62% 8%;  filter: brightness(1.05) saturate(1.07); }
 .overlay { position: absolute; z-index: -2; inset: 0; pointer-events: none; background: linear-gradient(90deg,#211614 0%,#211614e6 18%,#21161499 36%,#21161438 55%,#21161414 72%,#21161405 100%),linear-gradient(0deg,#211614e0 0%,#2116141a 24%,transparent 55%); }
 .orbit { position: absolute; z-index: -1; top: 10%; bottom: 0; right: 4.5%; height: 96%; width: 47%; color: #ecd8c2; opacity: .27; pointer-events: none; }
 .copy { position: absolute; z-index: 2; left: 7.5%; top: 50%; transform: translateY(-44%); width: 50%; }
