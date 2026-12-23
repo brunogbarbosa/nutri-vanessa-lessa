@@ -2,12 +2,9 @@ export const site = {
   name: "Vanessa Lessa",
   profession: "Nutricionista",
   title: "Vanessa Lessa | Nutricionista em Salvador e on-line",
-  // TODO: confirmar o WhatsApp exato com a Vanessa. O link público da bio do
-  // Instagram (@vanessalessanutri) é o Linktree abaixo; o número direto não
-  // foi confirmado, então os CTAs apontam para o link real de agendamento.
-  phone: "",
-  displayPhone: "linktr.ee/vanessalessanutri",
-  contactUrl: "https://linktr.ee/vanessalessanutri",
+  phone: "5571983170445",
+  displayPhone: "+55 (71) 98317-0445",
+  contactUrl: "https://wa.me/5571983170445",
   instagram: "https://www.instagram.com/vanessalessanutri/",
   instagramHandle: "@vanessalessanutri",
   description:

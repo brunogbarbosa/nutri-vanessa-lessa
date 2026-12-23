@@ -29,8 +29,8 @@ async function ensureInternalAndContactLinks(page) {
       continue;
     }
     const target = new URL(href);
-    if (target.hostname === "linktr.ee") {
-      assert.equal(target.pathname, "/vanessalessanutri");
+    if (target.hostname === "wa.me") {
+      assert.equal(target.pathname, "/5571983170445");
       continue;
     }
     assert.equal(href, "https://www.instagram.com/vanessalessanutri/");

@@ -19,7 +19,7 @@ npm run typecheck
 
 ## Pendências antes de divulgar
 
-- **WhatsApp direto**: o número não foi confirmado. Os CTAs apontam para o link real de agendamento da bio do Instagram (https://linktr.ee/vanessalessanutri). Ao confirmar o número, preencha `phone`/`displayPhone` em `lib/site.ts` (há um TODO no arquivo) e os CTAs passam a abrir o WhatsApp com mensagem pronta.
+- **WhatsApp direto**: +55 (71) 98317-0445 (confirmado em 23/12/2026). Os CTAs abrem o WhatsApp com mensagem pronta via `wa.me/5571983170445`.
 - **CRN e endereço do consultório**: não constam no perfil público consultado e por isso não aparecem no site. Confirmar com a Vanessa antes de publicar.
 
 Conteúdo baseado apenas no perfil público do Instagram consultado em 22/12/2026. Sem promessas de resultado, preços ou credenciais não confirmadas.
