@@ -66,6 +66,20 @@ export const metadata: Metadata = {
     description: site.description,
     locale: "pt_BR",
     type: "website",
+    images: [
+      {
+        url: "https://nutrivanessalessa.vercel.app/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Vanessa Lessa — Nutricionista",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: site.title,
+    description: site.description,
+    images: ["https://nutrivanessalessa.vercel.app/og-image.jpg"],
   },
 };
 
